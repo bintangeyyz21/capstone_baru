@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Keranjang &mdash; Telang Farma</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fonts/icomoon/style.css">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/jquery-ui.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+
+
+    <link rel="stylesheet" href="css/aos.css">
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body data-role="pelanggan">
+
+    <div class="site-wrap">
+
+
+        <div class="site-navbar py-2">
+            <div class="search-wrap">
+                <div class="container">
+                    <a href="#" class="search-close js-search-close"><span class="icon-close2"></span></a>
+                    <form action="shop.html" method="get">
+                        <input type="text" name="q" class="form-control" placeholder="Cari obat lalu tekan enter...">
+                    </form>
+                </div>
+            </div>
+            <div class="container">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div class="logo">
+                        <div class="site-logo"><a href="index.html" class="js-logo-clone"><strong class="text-primary">Telang</strong> Farma</a></div>
+                    </div>
+                    <div class="main-nav d-none d-lg-block">
+                        <nav class="site-navigation text-right text-md-center" role="navigation">
+                            <ul class="site-menu js-clone-nav d-none d-lg-block">
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="shop.html">Daftar Obat</a></li>
+                                <li class="has-children"><a href="#">Kategori</a>
+                                    <ul class="dropdown">
+                                        <li><a href="shop.html?q=Alat Kesehatan">Alat Kesehatan</a></li>
+                                        <li><a href="shop.html?q=Analgesik">Analgesik</a></li>
+                                        <li><a href="shop.html?q=Antibiotik">Antibiotik</a></li>
+                                        <li><a href="shop.html?q=Antihistamin">Antihistamin</a></li>
+                                        <li><a href="shop.html?q=Antiinflamasi">Antiinflamasi</a></li>
+                                        <li><a href="shop.html?q=Diabetes">Diabetes</a></li>
+                                        <li><a href="shop.html?q=Hipertensi">Hipertensi</a></li>
+                                        <li><a href="shop.html?q=Hormon">Hormon</a></li>
+                                        <li><a href="shop.html?q=Kolesterol">Kolesterol</a></li>
+                                        <li><a href="shop.html?q=Lambung">Lambung</a></li>
+                                        <li><a href="shop.html?q=Obat Luar">Obat Luar</a></li>
+                                        <li><a href="shop.html?q=Pencernaan">Pencernaan</a></li>
+                                        <li><a href="shop.html?q=Perawatan Luka">Perawatan Luka</a></li>
+                                        <li><a href="shop.html?q=Pernapasan">Pernapasan</a></li>
+                                        <li><a href="shop.html?q=Vitamin">Vitamin</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="riwayat.html">Riwayat Pesanan</a></li>
+                                <li><a href="about.html">About</a></li>
+                                <li><a href="contact.html">Contact</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="icons">
+                        <a href="#" class="icons-btn d-inline-block js-search-open"><span class="icon-search"></span></a>
+                        <a href="cart.html" class="icons-btn d-inline-block bag"><span class="icon-shopping-bag"></span><span class="number">0</span></a>
+                        <a href="profil.html" class="icons-btn d-inline-block" title="Akun"><span class="icon-user"></span></a>
+                        <a href="#" class="site-menu-toggle js-menu-toggle ml-3 d-inline-block d-lg-none"><span class="icon-menu"></span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="bg-light py-3">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12 mb-0"><a href="index.html">Home</a> <span class="mx-2 mb-0">/</span> <strong class="text-black">Keranjang</strong> </div>
+                </div>
+            </div>
+        </div>
+        <div class="site-section ">
+            <div class="container">
+                <div class="row mb-5">
+                    <div class="col-md-12">
+                        <div class="site-blocks-table table-responsive">
+                            <table class="table table-bordered">
+                                <thead>
+                                    <tr>
+                                        <th>Gambar</th>
+                                        <th>Obat</th>
+                                        <th>Harga</th>
+                                        <th>Jumlah</th>
+                                        <th>Total</th>
+                                        <th>Hapus</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="baris"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6"><a href="shop.html" class="btn btn-outline-primary btn-md px-4">Lanjut Belanja</a></div>
+                    <div class="col-md-6 pl-md-5">
+                        <div class="row justify-content-end">
+                            <div class="col-md-8">
+                                <div class="row">
+                                    <div class="col-md-12 text-right border-bottom mb-4">
+                                        <h3 class="text-black h4 text-uppercase">Ringkasan</h3>
+                                    </div>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-6">Subtotal</div>
+                                    <div class="col-6 text-right"><strong class="text-black" id="subtotal"></strong></div>
+                                </div>
+                                <div class="row mb-3">
+                                    <div class="col-6">Ongkos Kirim</div>
+                                    <div class="col-6 text-right"><strong class="text-black" id="ongkir"></strong></div>
+                                </div>
+                                <div class="row mb-5">
+                                    <div class="col-6">Total</div>
+                                    <div class="col-6 text-right"><strong class="text-black" id="total"></strong></div>
+                                </div>
+                                <button id="lanjut" class="btn btn-primary btn-lg btn-block" onclick="location.href='checkout.html'">Checkout</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <footer class="site-footer bg-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
+
+                        <div class="block-7">
+                            <h3 class="footer-heading mb-4">About <strong class="text-primary">Telang Farma</strong></h3>
+                            <p>Apotik Telang Farma — Sistem Informasi Apotek untuk pelanggan, kasir, dan pemilik apotek.</p>
+                        </div>
+
+                    </div>
+                    <div class="col-lg-3 mx-auto mb-5 mb-lg-0">
+                        <h3 class="footer-heading mb-4">Menu</h3>
+                        <ul class="list-unstyled">
+                            <li><a href="shop.html">Daftar Obat</a></li>
+                            <li><a href="cart.html">Keranjang</a></li>
+                            <li><a href="riwayat.html">Riwayat Pesanan</a></li>
+                            <li><a href="login.html">Ganti Peran</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+                        <div class="block-5 mb-5">
+                            <h3 class="footer-heading mb-4">Contact Info</h3>
+                            <ul class="list-unstyled">
+                                <li class="address">Perumahan Telang Inda, Telang, Kec. Kamal, Kabupaten Bangkalan, Jawa Timur</li>
+                                <li class="phone">+62 852-3450-0175</li>
+                                <li class="email">-</li>
+                            </ul>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+    </div>
+    </footer>
+    </div>
+
+    <script src="js/jquery-3.3.1.min.js"></script>
+    <script src="js/jquery-ui.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/telang.js"></script>
+    <script>
+        gambarKeranjang();
+    </script>
+</body>
+
+</html>
